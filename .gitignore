@@ -2,3 +2,7 @@
 *.sqlite3
 __pycache__/
 .env
+motdepasse.txt
+cle.txt
+parametres.json
+sauvegardes/
