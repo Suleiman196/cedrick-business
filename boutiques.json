@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nom": "Boutique principale",
+    "fichier": "cedrick.db",
+    "taux": 2300.0,
+    "entreprise": "Maison Microsoft Service",
+    "whatsapp": "+243991342010",
+    "email": "maisonmicrosoftservice@gmail.com"
+  },
+  {
+    "id": 2,
+    "nom": "GLOIRE WIFI ZONE",
+    "fichier": "boutique_2.db",
+    "taux": 2300.0,
+    "entreprise": "Maison Microsoft Service",
+    "whatsapp": "+243991342010",
+    "email": "maisonmicrosoftservice@gmail.com"
+  }
+]
